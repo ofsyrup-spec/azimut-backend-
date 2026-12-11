@@ -1,0 +1,219 @@
+﻿NUMERO;DATA;SCADENZA;CLIENTE;PIVA_CLIENTE;INDIRIZZO_CLIENTE;IMPONIBILE;IVA;TOTALE;STATO_PAGAMENTO;STATO
+FT-TEST-001;Tue Oct 13 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);Fri Nov 13 2026 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);Cliente Test Srl;01234567890;;60.00;13.20;73.20;non_pagata;emessa
+FATT-2026-0001;Fri Oct 09 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);Sun Nov 08 2026 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);prova5;;;0.03;0.01;0.04;da_pagare;emessa
+2023100001/0001;Wed Jan 04 2023 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;STAZIONE DI SERVIZIO NON SOLO CARBURANTI;04205850755;;131.15;28.85;160.00;non_pagata;emessa
+2023100002/0002;Wed Jan 04 2023 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SELF AREA ENI MAZZOTTA LUIGI;02616370751;;277.87;61.12;338.99;non_pagata;emessa
+2022100108/0108;Fri Dec 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;799.36;175.86;975.22;non_pagata;emessa
+2022100112/0112;Fri Dec 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TECNAUTO SNC;04185960756;;728.03;160.16;888.19;non_pagata;emessa
+2022100111/0111;Fri Dec 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;478.28;105.22;583.50;non_pagata;emessa
+2022100110/0110;Fri Dec 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;648.76;142.72;791.48;non_pagata;emessa
+2022100109/0109;Fri Dec 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;188.22;41.41;229.63;non_pagata;emessa
+2022100106/0106;Wed Dec 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;52.46;11.54;64.00;non_pagata;emessa
+2022100095/0095;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AUTODONNO di Donno Mariano;04698330752;;54.10;11.90;66.00;non_pagata;emessa
+2022100104/0104;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CANOCI PIETRO;01477810749;;352.87;77.63;430.50;non_pagata;emessa
+2022100105/0105;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MD di Masciello Daniele;04986390757;;321.72;70.78;392.50;non_pagata;emessa
+2022100103/0103;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;1121.74;246.78;1368.52;non_pagata;emessa
+2022100102/0102;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;327.87;72.13;400.00;non_pagata;emessa
+2022100101/0101;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;903.90;198.86;1102.76;non_pagata;emessa
+2022100100/0100;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;439.20;96.62;535.82;non_pagata;emessa
+2022100099/0099;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;IP STAZIONE DI SERVIZIO;02340420740;;38.03;8.36;46.39;non_pagata;emessa
+2022100098/0098;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;104.10;22.90;127.00;non_pagata;emessa
+2022100097/0097;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;53.28;11.73;65.01;non_pagata;emessa
+2022100096/0096;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MARTINO ANTONIO;03058420757;;145.91;32.09;178.00;non_pagata;emessa
+2022100094/0094;Thu Nov 17 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;NEW SERVICE CAR;01963680747;;45.08;9.92;55.00;non_pagata;emessa
+2022100093/0093;Wed Nov 16 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TECNAUTO SNC;04185960756;;428.43;94.25;522.68;non_pagata;emessa
+2022100089/0089;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;602.60;132.57;735.17;non_pagata;emessa
+2022100092/0092;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;A TUTTO GAS;04557870757;;168.00;36.96;204.96;non_pagata;emessa
+2022100091/0091;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;622.95;137.05;760.00;non_pagata;emessa
+2022100090/0090;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;584.08;128.51;712.59;non_pagata;emessa
+2022100088/0088;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;734.36;161.56;895.92;non_pagata;emessa
+2022100087/0087;Fri Oct 21 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;IP STAZIONE DI SERVIZIO;02340420740;;95.10;20.91;116.01;non_pagata;emessa
+2022100086/0086;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;MASSELLO SRL;02495480754;;363.52;79.96;443.48;non_pagata;emessa
+2022100085/0085;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIZZO VALTER;03738770753;;131.15;28.86;160.01;non_pagata;emessa
+2022100084/0084;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;127.87;28.13;156.00;non_pagata;emessa
+2022100079/0079;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;278.69;61.31;340.00;non_pagata;emessa
+2022100083/0083;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;926.60;203.85;1130.45;non_pagata;emessa
+2022100081/0081;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;365.54;80.42;445.96;non_pagata;emessa
+2022100080/0080;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;158.61;34.89;193.50;non_pagata;emessa
+2022100082/0082;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;351.85;77.41;429.26;non_pagata;emessa
+2022100078/0078;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;638.00;140.36;778.36;non_pagata;emessa
+2022100077/0077;Wed Sep 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;79.52;17.49;97.01;non_pagata;emessa
+2022100076/0076;Wed Sep 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SELF AREA ENI MAZZOTTA LUIGI;02616370751;;345.08;75.90;420.98;non_pagata;emessa
+2022100107/0107;Wed Sep 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TECNAUTO SNC;04185960756;;22.00;4.84;26.84;non_pagata;emessa
+2022100075/0075;Mon Sep 12 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AUTOBRILL;03175400757;;122.95;27.05;150.00;non_pagata;emessa
+2022100074/0074;Wed Aug 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;399.82;87.95;487.77;non_pagata;emessa
+2022100073/0073;Wed Aug 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;630.74;138.76;769.50;non_pagata;emessa
+2022100072/0072;Wed Aug 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;239.98;52.80;292.78;non_pagata;emessa
+2022100071/0071;Tue Aug 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;781.53;171.92;953.45;non_pagata;emessa
+2022100070/0070;Tue Aug 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;742.20;163.27;905.47;non_pagata;emessa
+2022100066/0066;Fri Jul 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;439.45;96.68;536.13;non_pagata;emessa
+2022100069/0069;Fri Jul 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;464.11;102.10;566.21;non_pagata;emessa
+2022100068/0068;Fri Jul 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;399.00;87.78;486.78;non_pagata;emessa
+2022100067/0067;Fri Jul 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;412.51;90.74;503.25;non_pagata;emessa
+2022100065/0065;Mon Jul 25 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STAZIONE DI SERVIZIO Q8 DI VITO ANGELINI;02117060745;;98.36;21.64;120.00;non_pagata;emessa
+2022100064/0064;Wed Jul 06 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;S.G.M. S.P.A.;03500970755;;740.00;0.00;740.00;non_pagata;emessa
+2022100062/0062;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STAZIONE DI SERVIZIO NON SOLO CARBURANTI;04205850755;;65.57;14.43;80.00;non_pagata;emessa
+2022100061/0061;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;450.55;99.13;549.68;non_pagata;emessa
+2022100060/0060;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;481.96;106.04;588.00;non_pagata;emessa
+2022100059/0059;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;1024.56;225.39;1249.95;non_pagata;emessa
+2022100063/0063;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;210.66;46.35;257.01;non_pagata;emessa
+2022100058/0058;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;886.40;195.00;1081.40;non_pagata;emessa
+2022100057/0057;Thu Jun 23 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CO.GEST SRL;03314500756;;81.15;17.85;99.00;non_pagata;emessa
+2022100056/0056;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;370.61;81.54;452.15;non_pagata;emessa
+2022100055/0055;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;191.68;42.16;233.84;non_pagata;emessa
+2022100054/0054;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;875.43;192.59;1068.02;non_pagata;emessa
+2022100053/0053;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;478.80;105.33;584.13;non_pagata;emessa
+2022100052/0052;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;98.36;21.63;119.99;non_pagata;emessa
+2022100051/0051;Tue May 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;80.33;17.68;98.01;non_pagata;emessa
+2022100050/0050;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;47.54;10.46;58.00;non_pagata;emessa
+2022100049/0049;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ENI STATION 19209;00719820748;;73.77;16.23;90.00;non_pagata;emessa
+2022100048/0048;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;181.97;40.03;222.00;non_pagata;emessa
+2022100047/0047;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;71.31;15.68;86.99;non_pagata;emessa
+2022100046/0046;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIFAG S.U.R.L.;02384930745;;60.66;13.33;73.99;non_pagata;emessa
+2022100045/0045;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TUNDO GROUP SRL;04591430758;;243.00;53.46;296.46;non_pagata;emessa
+2022100044/0044;Wed May 25 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AUTP PIN & VINCI SRL;03143140733;;20.49;4.50;24.99;non_pagata;emessa
+2022100042/0042;Fri May 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STAZIONE DI SERVIZIO NON SOLO CARBURANTI;04205850755;;61.47;13.52;74.99;non_pagata;emessa
+2022100041/0041;Wed May 04 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STAZIONE DI SERVIZIO NON SOLO CARBURANTI;04205850755;;61.47;13.52;74.99;non_pagata;emessa
+2022100036/0036;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;794.07;174.69;968.76;non_pagata;emessa
+2022100040/0040;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TECNAUTO SNC;04185960756;;378.06;83.17;461.23;non_pagata;emessa
+2022100039/0039;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;174.59;38.42;213.01;non_pagata;emessa
+2022100038/0038;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;467.40;102.82;570.22;non_pagata;emessa
+2022100037/0037;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;544.40;119.76;664.16;non_pagata;emessa
+2022100035/0035;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;328.73;72.31;401.04;non_pagata;emessa
+2022100034/0034;Thu Apr 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;PUNTO BELLO SAS;02014840744;;34.43;7.57;42.00;non_pagata;emessa
+2022100033/0033;Tue Apr 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIZZO VALTER;03738770753;;49.18;10.82;60.00;non_pagata;emessa
+2022100032/0032;Fri Apr 22 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CANOCI PIETRO;01477810749;;154.92;34.08;189.00;non_pagata;emessa
+2022100031/0031;Fri Apr 22 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LUX AUTO;03009200753;;23.36;5.14;28.50;non_pagata;emessa
+2022100030/0030;Tue Apr 05 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;GIOFFREDA MULTISERVICE;04658930757;;32.79;7.21;40.00;non_pagata;emessa
+2022100027/0027;Thu Mar 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;428.84;94.35;523.19;non_pagata;emessa
+2022100026/0026;Thu Mar 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;142.76;31.41;174.17;non_pagata;emessa
+2022100029/0029;Thu Mar 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;514.94;113.29;628.23;non_pagata;emessa
+2022100028/0028;Thu Mar 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;563.73;124.02;687.75;non_pagata;emessa
+2022100024/0024;Wed Mar 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ENI AUTOGRIL STAPANE;04242240754;;143.44;31.56;175.00;non_pagata;emessa
+2022100023/0023;Sat Mar 19 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;28.69;6.31;35.00;non_pagata;emessa
+2022100022/0022;Fri Mar 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIZZO VALTER;03738770753;;27.05;5.95;33.00;non_pagata;emessa
+2022100021/0021;Fri Mar 04 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIFAG S.U.R.L.;02384930745;;101.64;22.36;124.00;non_pagata;emessa
+2022100020/0020;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CARRIERO ENERGY S.r.l.;04349280752;;245.90;54.10;300.00;non_pagata;emessa
+2022100017/0017;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIZZO VALTER;03738770753;;27.05;5.95;33.00;non_pagata;emessa
+2022100016/0016;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;388.35;85.44;473.79;non_pagata;emessa
+2022100015/0015;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;615.08;135.32;750.40;non_pagata;emessa
+2022100019/0019;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;74.76;16.45;91.21;non_pagata;emessa
+2022100018/0018;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;333.24;73.31;406.55;non_pagata;emessa
+2022100014/0014;Fri Feb 25 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIZZO VALTER;03738770753;;50.82;11.18;62.00;non_pagata;emessa
+2022100013/0013;Tue Feb 22 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIFAG S.U.R.L.;02384930745;;55.74;12.26;68.00;non_pagata;emessa
+2022100012/0012;Tue Feb 22 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIZZO VALTER;03738770753;;50.82;11.18;62.00;non_pagata;emessa
+2022100011/0011;Tue Feb 22 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;45.90;10.10;56.00;non_pagata;emessa
+2022100010/0010;Thu Feb 10 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CO.GEST SRL;03314500756;;100.00;22.00;122.00;non_pagata;emessa
+2022100008/0008;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;843.70;185.61;1029.31;non_pagata;emessa
+2022100009/0009;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;992.33;218.31;1210.64;non_pagata;emessa
+2022100006/0006;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;623.68;137.21;760.89;non_pagata;emessa
+2022100007/0007;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;225.01;49.50;274.51;non_pagata;emessa
+2022100005/0005;Thu Jan 27 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;235.24;51.75;287.00;non_pagata;emessa
+2022100004/0004;Wed Jan 26 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MARTINO ANTONIO;03058420757;;104.10;22.90;127.00;non_pagata;emessa
+2022100003/0003;Thu Jan 20 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIFAG S.R.L.;02384930745;;54.92;12.08;67.00;non_pagata;emessa
+2022100002/0002;Tue Jan 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DE.MI. SRL;04121130753;;61.48;13.53;75.00;non_pagata;emessa
+2022100001/0001;Thu Jan 13 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AUTORICAMBI  F.LLI PAPA;04690710753;;40.00;8.80;48.80;non_pagata;emessa
+2021100103/0103;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;559.40;123.07;682.47;non_pagata;emessa
+2021100105/0105;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;45.06;9.91;54.97;non_pagata;emessa
+2021100104/0104;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;336.88;74.11;410.99;non_pagata;emessa
+2021100106/0106;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;387.00;85.14;472.14;non_pagata;emessa
+2021100102/0102;Tue Dec 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;118.85;26.15;145.00;non_pagata;emessa
+2021100101/0101;Tue Dec 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CANOCI PIETRO;01477810749;;40.98;9.02;50.00;non_pagata;emessa
+2021100100/0100;Tue Dec 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;C&P Fuel S.A.S.;02585790740;;81.97;18.03;100.00;non_pagata;emessa
+2021100099/0099;Tue Dec 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SELF AREA ENI MAZZOTTA LUIGI;02616370751;;181.15;39.85;221.00;non_pagata;emessa
+2021100098/0098;Mon Dec 27 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TECNAUTO SNC;04185960756;;490.65;107.94;598.59;non_pagata;emessa
+2021100097/0097;Thu Dec 16 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;225.41;49.59;275.00;non_pagata;emessa
+2021100096/0096;Thu Dec 16 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DE.MI. SRL;04121130753;;61.48;13.52;75.00;non_pagata;emessa
+2021100092/0092;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;138.31;30.42;168.73;non_pagata;emessa
+2021100093/0093;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;396.96;87.36;484.32;non_pagata;emessa
+2021100094/0094;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;913.58;199.96;1113.54;non_pagata;emessa
+2021100095/0095;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;998.28;219.63;1217.91;non_pagata;emessa
+2021100091/0091;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ENI AUTOGRIL STAPANE;04242240754;;194.67;42.83;237.50;non_pagata;emessa
+2021100090/0090;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;362.20;79.68;441.88;non_pagata;emessa
+2021100089/0089;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;559.52;123.13;682.65;non_pagata;emessa
+2021100088/0088;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;630.21;138.63;768.84;non_pagata;emessa
+2021100087/0087;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;482.81;106.22;589.03;non_pagata;emessa
+2021100086/0086;Tue Oct 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;MARTINO ANTONIO;03058420757;;200.82;44.18;245.00;non_pagata;emessa
+2021100085/0085;Fri Oct 22 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;FORLETTI S.N.C.;04197340757;;204.93;45.08;250.01;non_pagata;emessa
+2021100084/0084;Mon Oct 18 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LEIDON GUCEJ;05018190750;;63.93;14.07;78.00;non_pagata;emessa
+2021100083/0083;Fri Oct 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;PRIMAVERILI VITTORIO;02619370741;;61.89;13.62;75.50;non_pagata;emessa
+2021100082/0082;Thu Oct 14 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CO.GEST SRL;03314500756;;99.90;21.98;121.88;non_pagata;emessa
+2021100081/0081;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;667.29;146.80;814.10;non_pagata;emessa
+2021100079/0079;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;356.90;78.52;435.42;non_pagata;emessa
+2021100078/0078;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;157.38;34.62;192.00;non_pagata;emessa
+2021100077/0077;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;568.48;125.07;693.55;non_pagata;emessa
+2021100080/0080;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;67.87;14.93;82.80;non_pagata;emessa
+2021100075/0075;Tue Sep 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;C&P Fuel S.A.S.;02585790740;;69.67;15.33;85.00;non_pagata;emessa
+2021100074/0074;Mon Sep 27 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIZZO VALTER;03738770753;;48.35;10.64;58.99;non_pagata;emessa
+2021100073/0073;Mon Sep 27 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;C&P Fuel S.A.S.;02585790740;;93.44;20.56;114.00;non_pagata;emessa
+2021100072/0072;Tue Aug 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELIZIA POINT;04557870757;;310.43;68.30;378.73;non_pagata;emessa
+2021100070/0070;Tue Aug 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIFAG S.R.L.;02384930745;;106.56;23.45;130.01;non_pagata;emessa
+2021100071/0071;Tue Aug 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;428.01;93.11;521.12;non_pagata;emessa
+2021100068/0068;Mon Aug 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;954.92;210.08;1165.00;non_pagata;emessa
+2021100069/0069;Mon Aug 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;812.65;178.78;991.43;non_pagata;emessa
+2021100067/0067;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;756.26;166.38;922.64;non_pagata;emessa
+2021100066/0066;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELIZIA POINT;04557870757;;604.33;132.95;737.29;non_pagata;emessa
+2021100065/0065;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;465.20;102.34;567.54;non_pagata;emessa
+2021100064/0064;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAMOIL PATTINI BENIAMINO;01851380749;;131.97;29.03;161.00;non_pagata;emessa
+2021100063/0063;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STEFANO GESTIONI S.R.L.S.;02573270747;;122.96;27.05;150.01;non_pagata;emessa
+2021100062/0062;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;714.40;157.17;871.57;non_pagata;emessa
+2021100061/0061;Mon Jul 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Del Coco srls;04935140758;;182.12;40.07;222.19;non_pagata;emessa
+2021100060/0060;Thu Jul 22 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CARRIERO ENERGY S.r.l.;04349280752;;338.68;74.51;413.19;non_pagata;emessa
+2021100058/0058;Thu Jul 22 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CO.GEST SRL;03314500756;;172.28;37.90;210.18;non_pagata;emessa
+2021100059/0059;Thu Jul 22 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;147.54;32.46;180.00;non_pagata;emessa
+2021100057/0057;Wed Jun 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TECNAUTO SNC;04185960756;;122.46;26.94;149.40;non_pagata;emessa
+2021100054/0054;Wed Jun 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;264.60;58.21;322.81;non_pagata;emessa
+2021100055/0055;Wed Jun 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;96.00;21.12;117.12;non_pagata;emessa
+2021100056/0056;Wed Jun 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;226.10;49.74;275.84;non_pagata;emessa
+2021100053/0053;Fri Jun 25 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;STAZIONE DI SERVIZIO Q8 NEGLIA;02099670743;;40.98;9.02;50.00;non_pagata;emessa
+2021100051/0051;Wed Jun 16 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;S.G.M. S.P.A.;03500970755;;437.50;87.50;525.00;non_pagata;emessa
+2021100050/0050;Fri Jun 04 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIZZO VALTER;03738770753;;27.87;6.13;34.00;non_pagata;emessa
+2021100046/0046;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;601.75;132.39;734.14;non_pagata;emessa
+2021100047/0047;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;521.50;114.73;636.23;non_pagata;emessa
+2021100048/0048;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;678.32;149.23;827.55;non_pagata;emessa
+2021100049/0049;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;541.67;119.17;660.84;non_pagata;emessa
+2021100045/0045;Fri May 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;C&P Fuel S.A.S.;02585790740;;36.07;7.93;44.00;non_pagata;emessa
+2021100044/0044;Fri May 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIZZO VALTER;03738770753;;48.36;10.64;59.00;non_pagata;emessa
+2021100042/0042;Tue May 11 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;S GAS SRLS;05078700753;;254.10;55.90;310.00;non_pagata;emessa
+2021100043/0043;Tue May 11 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AUTODONNO di Donno Mariano;04698330752;;68.03;14.97;82.99;non_pagata;emessa
+2021100039/0039;Fri May 07 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CO.GEST SRL;03314500756;;79.51;17.49;97.00;non_pagata;emessa
+2021100040/0040;Fri May 07 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TECNAUTO SNC;04185960756;;197.00;41.96;238.96;non_pagata;emessa
+2021100041/0041;Fri May 07 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SELF AREA ENI MAZZOTTA LUIGI;02616370751;;78.69;17.31;96.00;non_pagata;emessa
+2021100035/0035;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;638.74;140.52;779.26;non_pagata;emessa
+2021100036/0036;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;375.30;82.57;457.87;non_pagata;emessa
+2021100037/0037;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;471.56;83.51;555.07;non_pagata;emessa
+2021100038/0038;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;523.02;115.06;638.08;non_pagata;emessa
+2021100034/0034;Mon Apr 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;C&P Fuel S.A.S.;02585790740;;40.98;9.02;50.00;non_pagata;emessa
+2021100033/0033;Mon Apr 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AUTOLAVAGGIO PANICO DI PANICO DAVIDE;04619890751;;81.97;18.03;100.00;non_pagata;emessa
+2021100032/0032;Wed Apr 14 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SALENTO ANTINCENDIO;01992330751;;51.64;11.36;63.00;non_pagata;emessa
+2021100029/0029;Wed Mar 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;437.85;96.33;534.18;non_pagata;emessa
+2021100028/0028;Wed Mar 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;96.69;21.27;117.96;non_pagata;emessa
+2021100030/0030;Wed Mar 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;335.75;73.87;409.62;non_pagata;emessa
+2021100031/0031;Wed Mar 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;360.00;79.20;439.20;non_pagata;emessa
+2021100024/0024;Tue Mar 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BALLARINO & MAIORANO S.r.l.;03452630753;;69.59;15.31;84.90;non_pagata;emessa
+2021100025/0025;Tue Mar 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AUTOMART di Martino Antonio;04866860754;;32.79;7.21;40.00;non_pagata;emessa
+2021100026/0026;Tue Mar 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;24.59;5.41;30.00;non_pagata;emessa
+2021100027/0027;Tue Mar 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ENI AUTOGRIL STAPANE;04242240754;;47.54;10.46;58.00;non_pagata;emessa
+2021100022/0022;Fri Mar 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CANOCI PIETRO;01477810749;;81.96;18.03;99.99;non_pagata;emessa
+2021100021/0021;Fri Mar 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AUTOSERVICE DI FILIERI GIUSEPPE;04663030759;;96.71;21.28;117.99;non_pagata;emessa
+2021100020/0020;Fri Mar 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;STAZIONE CARBURANTI GPL DE PAOLIS GIOVANNI;02287850750;;24.59;5.41;30.00;non_pagata;emessa
+2021100023/0023;Thu Mar 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;NEW SERVICE CAR;01963680747;;40.98;9.01;49.99;non_pagata;emessa
+2021100018/0018;Thu Mar 18 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;32.79;7.21;40.00;non_pagata;emessa
+2021100019/0019;Thu Mar 18 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;STAZIONE DI SERVIZIO Q8 NEGLIA;02099670743;;82.38;18.12;100.50;non_pagata;emessa
+2021100014/0014;Fri Feb 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;727.64;160.08;887.72;non_pagata;emessa
+2021100017/0017;Fri Feb 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;EURORICAMBI di E.A.L. SRL;04873520755;;237.70;52.29;289.99;non_pagata;emessa
+2021100016/0016;Fri Feb 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;421.82;92.80;514.62;non_pagata;emessa
+2021100013/0013;Fri Feb 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;863.50;189.97;1053.47;non_pagata;emessa
+2021100015/0015;Fri Feb 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;323.03;71.07;394.10;non_pagata;emessa
+2021100012/0012;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MARTINO ANTONIO;03058420757;;270.49;59.51;330.00;non_pagata;emessa
+2021100011/0011;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CANOCI PIETRO;01477810749;;171.31;37.69;209.00;non_pagata;emessa
+2021100010/0010;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIZZO VALTER;03738770753;;59.02;12.98;72.00;non_pagata;emessa
+2021100008/0008;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;TECNAUTO SNC;04185960756;;386.72;85.08;471.80;non_pagata;emessa
+2021100009/0009;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SELF AREA ENI MAZZOTTA LUIGI;02616370751;;64.76;14.25;79.01;non_pagata;emessa
+2021100007/0007;Thu Feb 18 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;77.87;17.13;95.00;non_pagata;emessa
+2021100006/0006;Tue Feb 02 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DELTA OIL COMPANY SRL;03508450750;;288.17;63.20;351.37;non_pagata;emessa
+2021100005/0005;Mon Jan 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;61.48;13.52;75.00;non_pagata;emessa
+2021100004/0004;Mon Jan 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Sogecarb Petroli Soc. Coop.;04657540755;;605.07;133.12;738.19;non_pagata;emessa
+2021100003/0003;Mon Jan 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Tundo Petrol Station soc. Coop.;04778710758;;474.00;104.28;578.28;non_pagata;emessa
+2021100002/0002;Tue Jan 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ASSISTENZA PNEUMATICI MARTINO;04140930753;;127.06;27.95;155.01;non_pagata;emessa
+2021100001/0001;Tue Jan 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;GRANDAUTO BERNARDO SRLS;05049940751;;145.89;32.10;177.99;non_pagata;emessa

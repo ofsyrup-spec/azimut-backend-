@@ -1,0 +1,5 @@
+﻿NUMERO;DATA;SCADENZA;FORNITORE;PIVA_FORNITORE;INDIRIZZO_FORNITORE;IMPONIBILE;IVA;TOTALE;STATO_PAGAMENTO;STATO
+FATT/2026/001;Thu Oct 15 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;;;;37.79;8.31;46.10;da_pagare;registrata
+FATT/2026/004;Fri Oct 02 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;;;;175.20;38.54;213.74;da_pagare;registrata
+FATT/2026/002;Wed Sep 30 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;;;;152.64;33.58;186.22;da_pagare;registrata
+FATT/2026/003;Wed Sep 30 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;;;;113.05;24.87;137.92;da_pagare;registrata

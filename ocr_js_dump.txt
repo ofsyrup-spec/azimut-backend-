@@ -1,0 +1,66 @@
+﻿// routes/ocr.js
+const express = require('express');
+const router = express.Router();
+const multer = require('multer');
+const fs = require('fs');
+const path = require('path');
+const { spawn } = require('child_process');
+const { authenticate, isAdmin } = require('../middleware/auth');
+
+// Configura multer per salvare temporaneamente l'immagine caricata
+const upload = multer({ dest: 'C:/uploads/temp/' });
+
+// Percorso dello script Python
+const PYTHON_SCRIPT = 'C:\\wwwroot\\catalogo-backend\\ocr_script.py';
+
+router.post('/scan-invoice', authenticate, isAdmin, upload.single('image'), async (req, res) => {
+  try {
+    if (!req.file) {
+      return res.status(400).json({ success: false, message: 'Nessuna immagine caricata' });
+    }
+
+    const imagePath = req.file.path;
+    console.log('ðŸ” Esecuzione OCR (Python) su:', imagePath);
+
+    // Esegue lo script Python passando il percorso dell'immagine
+    const pythonProcess = spawn('C:\\Users\\Utente\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', [PYTHON_SCRIPT, imagePath]);
+
+    let stdoutData = '';
+    let stderrData = '';
+
+    pythonProcess.stdout.on('data', (data) => {
+      stdoutData += data.toString();
+    });
+
+    pythonProcess.stderr.on('data', (data) => {
+      stderrData += data.toString();
+    });
+
+    pythonProcess.on('close', (code) => {
+      // Pulisci il file temporaneo
+      if (fs.existsSync(imagePath)) fs.unlinkSync(imagePath);
+
+      if (code !== 0) {
+        console.error('[OCR PYTHON ERROR]', stderrData);
+        return res.status(500).json({ success: false, error: stderrData || 'Errore nello script Python' });
+      }
+
+      try {
+        // Parsa il JSON restituito da Python
+        const result = JSON.parse(stdoutData);
+        console.log('âœ… Dati estratti:', JSON.stringify(result).substring(0, 200) + '...');
+        res.json({ success: true, data: result });
+      } catch (parseErr) {
+        console.error('[OCR PARSE ERROR]', parseErr);
+        res.status(500).json({ success: false, error: 'Risposta Python non valida' });
+      }
+    });
+
+  } catch (error) {
+    console.error('[OCR ERROR]', error);
+    if (req.file && fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path);
+    res.status(500).json({ success: false, error: error.message });
+  }
+});
+
+module.exports = router;

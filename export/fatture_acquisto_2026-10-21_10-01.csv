@@ -1,0 +1,325 @@
+﻿NUMERO;DATA;SCADENZA;FORNITORE;PIVA_FORNITORE;INDIRIZZO_FORNITORE;IMPONIBILE;IVA;TOTALE;STATO_PAGAMENTO;STATO
+;Fri Oct 09 2026 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;prova22;;;83.00;18.26;101.26;pagata;registrata
+F-2022/0134;Thu Dec 29 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AFFARI VOSTRI SRLS;IT04855500759;LECCE KM.1;707.25;155.60;862.85;non_pagata;ricevuta
+F-2022/0144;Thu Dec 29 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;71.70;15.77;87.47;non_pagata;ricevuta
+F-2022/0143;Wed Dec 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;50.01;11.00;61.01;non_pagata;ricevuta
+F-2022/0137;Wed Dec 21 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;14.76;3.25;18.01;non_pagata;ricevuta
+F-2022/0138;Tue Dec 20 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;28.69;6.31;35.00;non_pagata;ricevuta
+F-2022/0141;Tue Dec 20 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;201.10;44.24;245.34;non_pagata;ricevuta
+F-2022/0140;Mon Dec 19 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;27.22;5.99;33.21;non_pagata;ricevuta
+F-2022/0131;Thu Dec 01 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;0.00;0.00;0.00;non_pagata;ricevuta
+F-2022/0142;Wed Nov 30 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;944.58;207.81;1152.39;non_pagata;ricevuta
+F-2022/0127;Mon Nov 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;114.76;25.25;140.01;non_pagata;ricevuta
+F-2022/0126;Thu Nov 24 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;98.40;21.65;120.05;non_pagata;ricevuta
+F-2022/0133;Thu Nov 24 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;120.00;26.40;146.40;non_pagata;ricevuta
+F-2022/0139;Thu Nov 24 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;460.38;101.28;561.66;non_pagata;ricevuta
+F-2022/0124;Wed Nov 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;49.43;10.87;60.30;non_pagata;ricevuta
+F-2022/0125;Wed Nov 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;38.53;8.48;47.01;non_pagata;ricevuta
+F-2022/0129;Wed Nov 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ORMALIGHT ITALY SRL;09771140960;via I Maggio 6;243.00;53.46;296.46;non_pagata;ricevuta
+F-2022/0122;Mon Nov 21 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;46.74;10.28;57.02;non_pagata;ricevuta
+F-2022/0118;Fri Nov 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";357.42;78.63;436.05;non_pagata;ricevuta
+F-2022/0123;Thu Nov 17 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;90.99;20.02;111.01;non_pagata;ricevuta
+F-2022/0117;Wed Nov 16 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;359.68;79.13;438.81;non_pagata;ricevuta
+F-2022/0116;Mon Nov 14 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";343.42;75.55;418.97;non_pagata;ricevuta
+F-2022/0128;Thu Nov 10 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;401.66;88.37;490.03;non_pagata;ricevuta
+F-2022/0121;Fri Nov 04 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;40.98;9.02;50.00;non_pagata;ricevuta
+F-2022/0115;Mon Oct 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;108.72;23.92;132.64;non_pagata;ricevuta
+F-2022/0113;Fri Oct 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;601.03;132.23;733.26;non_pagata;ricevuta
+F-2022/0114;Wed Oct 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;191.01;42.02;233.03;non_pagata;ricevuta
+F-2022/0110;Mon Oct 24 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ORMALIGHT ITALY SRL;09771140960;via I Maggio 6;359.00;78.98;437.98;non_pagata;ricevuta
+F-2022/0119;Sat Oct 22 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;30.34;6.67;37.01;non_pagata;ricevuta
+F-2022/0106;Wed Oct 19 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;729.20;160.42;889.62;non_pagata;ricevuta
+F-2022/0109;Mon Oct 17 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TOP DRIVE SRL;08098661211;via g. pascoli;826.44;181.82;1008.26;non_pagata;ricevuta
+F-2022/0132;Mon Oct 17 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TOP DRIVE SRL;08098661211;via g. pascoli;0.00;0.00;0.00;non_pagata;ricevuta
+F-2022/0103;Sat Oct 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;282.87;62.23;345.10;non_pagata;ricevuta
+F-2022/0105;Fri Oct 14 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";471.86;103.81;575.67;non_pagata;ricevuta
+F-2022/0120;Wed Oct 05 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;61.49;13.53;75.02;non_pagata;ricevuta
+F-2022/0112;Mon Oct 03 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;37.70;8.29;45.99;non_pagata;ricevuta
+F-2022/0092;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;749.04;164.79;913.83;non_pagata;ricevuta
+F-2022/0102;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;132.61;29.17;161.78;non_pagata;ricevuta
+F-2022/0104;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;822.29;177.50;999.79;non_pagata;ricevuta
+F-2022/0108;Fri Sep 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;733.08;161.28;894.36;non_pagata;ricevuta
+F-2022/0111;Mon Sep 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;15.99;3.52;19.51;non_pagata;ricevuta
+F-2022/0107;Fri Sep 23 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;1731.54;380.94;2112.48;non_pagata;ricevuta
+F-2022/0101;Tue Sep 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;66.00;14.52;80.52;non_pagata;ricevuta
+F-2022/0100;Fri Sep 16 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;88.94;19.57;108.51;non_pagata;ricevuta
+F-2022/0097;Thu Sep 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;265.40;58.39;323.79;non_pagata;ricevuta
+F-2022/0095;Wed Sep 14 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ORMALIGHT ITALY SRL;09771140960;via I Maggio 6;383.00;84.26;467.26;non_pagata;ricevuta
+F-2022/0099;Wed Sep 14 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;15.58;3.43;19.01;non_pagata;ricevuta
+F-2022/0096;Wed Sep 07 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;428.47;94.26;522.73;non_pagata;ricevuta
+F-2022/0136;Tue Sep 06 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;414.20;91.12;505.32;non_pagata;ricevuta
+F-2022/0088;Fri Sep 02 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;5.74;1.26;7.00;non_pagata;ricevuta
+F-2022/0091;Fri Sep 02 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;328.69;72.31;401.00;non_pagata;ricevuta
+F-2022/0094;Fri Sep 02 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";407.68;89.69;497.37;non_pagata;ricevuta
+F-2022/0098;Thu Sep 01 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;16.81;3.70;20.51;non_pagata;ricevuta
+F-2022/0093;Wed Aug 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;178.44;39.26;217.70;non_pagata;ricevuta
+F-2022/0089;Tue Aug 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LUBEX S.P.A.;00785630963;VIA G. DI VITTORIO13;602.40;132.53;734.93;non_pagata;ricevuta
+F-2022/0087;Fri Aug 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;431.35;94.90;526.25;non_pagata;ricevuta
+F-2022/0090;Wed Aug 24 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;1355.22;298.15;1653.37;non_pagata;ricevuta
+F-2022/0082;Sun Aug 14 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;1352.32;297.51;1649.83;non_pagata;ricevuta
+F-2022/0079;Fri Aug 05 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";415.49;91.41;506.90;non_pagata;ricevuta
+F-2022/0080;Thu Aug 04 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;291.82;64.20;356.02;non_pagata;ricevuta
+F-2022/0081;Thu Aug 04 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;336.07;73.93;410.00;non_pagata;ricevuta
+F-2022/0083;Mon Aug 01 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;820.07;180.41;1000.48;non_pagata;ricevuta
+F-2022/0084;Mon Aug 01 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ORMALIGHT ITALY SRL;09771140960;via I Maggio 6;264.00;58.08;322.08;non_pagata;ricevuta
+F-2022/0077;Tue Jul 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;130.38;28.68;159.06;non_pagata;ricevuta
+F-2022/0078;Mon Jul 25 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;850.02;187.00;1037.02;non_pagata;ricevuta
+F-2022/0085;Mon Jul 18 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;139.10;30.60;169.70;non_pagata;ricevuta
+F-2022/0076;Fri Jul 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;273.27;60.12;333.39;non_pagata;ricevuta
+F-2022/0086;Fri Jul 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";492.12;108.27;600.39;non_pagata;ricevuta
+F-2022/0073;Fri Jul 08 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;286.00;62.92;348.92;non_pagata;ricevuta
+F-2022/0067;Thu Jul 07 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;6.56;1.44;8.00;non_pagata;ricevuta
+F-2022/0066;Tue Jul 05 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;13.94;3.07;17.01;non_pagata;ricevuta
+F-2022/0069;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;730.36;160.68;891.04;non_pagata;ricevuta
+F-2022/0070;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;317.57;69.87;387.44;non_pagata;ricevuta
+F-2022/0072;Thu Jun 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;159.73;35.14;194.87;non_pagata;ricevuta
+F-2022/0075;Wed Jun 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAVOLA;;;214.12;47.11;261.23;non_pagata;ricevuta
+F-2022/0060;Tue Jun 28 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;814.90;179.28;994.18;non_pagata;ricevuta
+F-2022/0061;Mon Jun 27 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;524.80;115.46;640.26;non_pagata;ricevuta
+F-2022/0063;Fri Jun 24 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";330.71;72.76;403.47;non_pagata;ricevuta
+F-2022/0068;Fri Jun 24 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;367.80;80.92;448.72;non_pagata;ricevuta
+F-2022/0074;Wed Jun 22 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAVOLA;;;1990.30;437.87;2428.17;non_pagata;ricevuta
+F-2022/0058;Mon Jun 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAC SRL;02675390351;"Viale j. f. Kennedy, 21/A";461.68;101.57;563.25;non_pagata;ricevuta
+F-2022/0071;Wed Jun 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;162.24;35.69;197.93;non_pagata;ricevuta
+F-2022/0062;Fri Jun 10 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";628.32;138.23;766.55;non_pagata;ricevuta
+F-2022/0056;Thu Jun 09 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;202.15;44.47;246.62;non_pagata;ricevuta
+F-2022/0059;Wed Jun 08 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;387.98;85.36;473.34;non_pagata;ricevuta
+F-2022/0057;Mon Jun 06 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1216.27;267.58;1483.85;non_pagata;ricevuta
+F-2022/0052;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";179.81;39.56;219.37;non_pagata;ricevuta
+F-2022/0064;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";179.81;39.56;219.37;non_pagata;ricevuta
+F-2022/0065;Mon May 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;129.95;28.59;158.54;non_pagata;ricevuta
+F-2022/0053;Thu May 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LA GIEMME SRL;04009110752;via LECCE LIZZANELLO KM 2;32.80;7.22;40.02;non_pagata;ricevuta
+F-2022/0054;Thu May 26 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;820.53;180.52;1001.05;non_pagata;ricevuta
+F-2022/0050;Fri May 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";530.77;116.77;647.54;non_pagata;ricevuta
+F-2022/0051;Fri May 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;406.17;89.36;495.53;non_pagata;ricevuta
+F-2022/0055;Fri May 20 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;182.40;40.13;222.53;non_pagata;ricevuta
+F-2022/0049;Wed May 18 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;8.37;1.84;10.21;non_pagata;ricevuta
+F-2022/0048;Mon May 16 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;51.84;11.40;63.24;non_pagata;ricevuta
+F-2022/0046;Sun May 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;113.12;24.89;138.01;non_pagata;ricevuta
+F-2022/0047;Fri May 13 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;104.84;23.06;127.90;non_pagata;ricevuta
+F-2022/0044;Fri May 06 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";264.68;58.23;322.91;non_pagata;ricevuta
+F-2022/0045;Thu May 05 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;186.08;40.94;227.02;non_pagata;ricevuta
+F-2022/0037;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;583.50;128.37;711.87;non_pagata;ricevuta
+F-2022/0040;Sat Apr 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;130.46;28.70;159.16;non_pagata;ricevuta
+F-2022/0038;Fri Apr 22 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";56.94;12.53;69.47;non_pagata;ricevuta
+F-2022/0043;Thu Apr 21 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;413.67;91.01;504.68;non_pagata;ricevuta
+F-2022/0035;Fri Apr 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";311.68;68.57;380.25;non_pagata;ricevuta
+F-2022/0036;Fri Apr 15 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;65.46;14.40;79.86;non_pagata;ricevuta
+F-2022/0034;Tue Apr 12 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1141.64;251.16;1392.80;non_pagata;ricevuta
+F-2022/0042;Tue Apr 12 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TOP DRIVE SRL;08098661211;via g. pascoli;932.46;205.14;1137.60;non_pagata;ricevuta
+F-2022/0032;Mon Apr 11 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;114.76;25.25;140.01;non_pagata;ricevuta
+F-2022/0041;Thu Mar 31 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;626.72;137.88;764.60;non_pagata;ricevuta
+F-2022/0027;Wed Mar 30 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;11.80;2.60;14.40;non_pagata;ricevuta
+F-2022/0029;Tue Mar 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LA GIEMME SRL;04009110752;via LECCE LIZZANELLO KM 2;24.60;5.41;30.01;non_pagata;ricevuta
+F-2022/0033;Tue Mar 29 2022 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;864.03;190.09;1054.12;non_pagata;ricevuta
+F-2022/0026;Sat Mar 26 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;72.14;15.87;88.01;non_pagata;ricevuta
+F-2022/0025;Fri Mar 25 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";467.49;102.85;570.34;non_pagata;ricevuta
+F-2022/0028;Fri Mar 25 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;11.48;2.53;14.01;non_pagata;ricevuta
+F-2022/0039;Thu Mar 24 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;585.67;128.85;714.52;non_pagata;ricevuta
+F-2022/0030;Fri Mar 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AFFARI VOSTRI SRLS;IT04855500759;LECCE KM.1;707.25;155.60;862.85;non_pagata;ricevuta
+F-2022/0031;Fri Mar 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;147.60;32.47;180.07;non_pagata;ricevuta
+F-2022/0021;Tue Mar 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;105.79;23.27;129.06;non_pagata;ricevuta
+F-2022/0024;Tue Mar 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;283.98;62.48;346.45;non_pagata;ricevuta
+F-2022/0017;Thu Mar 10 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;297.15;65.37;362.52;non_pagata;ricevuta
+F-2022/0023;Tue Mar 08 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";105.89;23.30;129.19;non_pagata;ricevuta
+F-2022/0014;Mon Feb 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;98.63;21.70;120.33;non_pagata;ricevuta
+F-2022/0016;Thu Feb 24 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LA GIEMME SRL;04009110752;via LECCE LIZZANELLO KM 2;69.67;15.33;85.00;non_pagata;ricevuta
+F-2022/0018;Wed Feb 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;330.41;72.69;403.10;non_pagata;ricevuta
+F-2022/0022;Wed Feb 23 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";275.62;60.64;336.25;non_pagata;ricevuta
+F-2022/0009;Tue Feb 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;83.30;18.33;101.63;non_pagata;ricevuta
+F-2022/0013;Tue Feb 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;244.80;53.86;298.66;non_pagata;ricevuta
+F-2022/0019;Tue Feb 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;160.43;35.29;195.72;non_pagata;ricevuta
+F-2022/0020;Tue Feb 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;204.03;44.89;248.91;non_pagata;ricevuta
+F-2022/0015;Mon Feb 14 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;524.19;115.32;639.51;non_pagata;ricevuta
+F-2022/0135;Wed Feb 02 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;2PDUEPPI PARITI PAOLA;;;538.25;118.42;656.67;non_pagata;ricevuta
+F-2022/0011;Tue Feb 01 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;69.70;15.33;85.03;non_pagata;ricevuta
+F-2022/0003;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;143.05;31.47;174.52;non_pagata;ricevuta
+F-2022/0007;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;99.27;21.84;121.11;non_pagata;ricevuta
+F-2022/0012;Mon Jan 31 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;696.51;153.23;849.74;non_pagata;ricevuta
+F-2022/0005;Fri Jan 28 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";108.94;23.97;132.90;non_pagata;ricevuta
+F-2022/0008;Wed Jan 26 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;614.24;135.13;749.37;non_pagata;ricevuta
+F-2022/0004;Thu Jan 20 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;52.42;11.53;63.95;non_pagata;ricevuta
+F-2022/0006;Tue Jan 18 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SIRAL S.P.A.;IT12281740154;via BOSCOFANGONE Z.I.;765.33;168.37;933.70;non_pagata;ricevuta
+F-2022/0002;Sat Jan 15 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;96.90;21.32;118.22;non_pagata;ricevuta
+F-2022/0001;Fri Jan 14 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";148.81;32.74;181.55;non_pagata;ricevuta
+F-2022/0010;Fri Jan 14 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;105.60;23.23;128.83;non_pagata;ricevuta
+F-2022/0130;Wed Jan 05 2022 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;79.77;17.55;97.32;non_pagata;ricevuta
+F-2021/0129;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;NEGOZIO;;;20627.94;4538.15;25166.09;non_pagata;ricevuta
+F-2021/0130;Thu Dec 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";367.58;80.87;448.44;non_pagata;ricevuta
+F-2021/0132;Wed Dec 29 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;13.49;2.97;16.46;non_pagata;ricevuta
+F-2021/0134;Wed Dec 29 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AFFARI VOSTRI SRLS;IT04855500759;LECCE KM.1;707.25;155.60;862.85;non_pagata;ricevuta
+F-2021/0128;Tue Dec 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;NEGOZIO;;;6210.86;1365.90;7576.76;non_pagata;ricevuta
+F-2021/0131;Mon Dec 27 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;86.85;19.11;105.96;non_pagata;ricevuta
+F-2021/0122;Tue Dec 21 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;732.88;161.23;894.11;non_pagata;ricevuta
+F-2021/0133;Mon Dec 20 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;247.31;54.41;301.72;non_pagata;ricevuta
+F-2021/0117;Fri Dec 17 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MURAMA SRL;09955480018;"VIA E. FERRARI, 10";334.10;73.50;407.60;non_pagata;ricevuta
+F-2021/0125;Fri Dec 17 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";137.81;30.32;168.13;non_pagata;ricevuta
+F-2021/0120;Wed Dec 15 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;70.22;15.45;85.66;non_pagata;ricevuta
+F-2021/0121;Mon Dec 13 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;91.80;20.20;112.00;non_pagata;ricevuta
+F-2021/0123;Fri Dec 03 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";203.74;44.82;248.57;non_pagata;ricevuta
+F-2021/0116;Wed Dec 01 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;MURAMA SRL;09955480018;"VIA E. FERRARI, 10";0.00;0.00;0.00;non_pagata;ricevuta
+F-2021/0124;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;87.05;19.08;106.13;non_pagata;ricevuta
+F-2021/0126;Tue Nov 30 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;323.71;71.22;394.92;non_pagata;ricevuta
+F-2021/0127;Fri Nov 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";146.87;32.31;179.18;non_pagata;ricevuta
+F-2021/0118;Thu Nov 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;X ONE DISTRIBUZIONE SRL;08098661211;via g. pascoli;556.88;122.51;679.39;non_pagata;ricevuta
+F-2021/0103;Fri Nov 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";197.74;43.50;241.25;non_pagata;ricevuta
+F-2021/0105;Thu Nov 18 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;90.00;19.80;109.80;non_pagata;ricevuta
+F-2021/0106;Tue Nov 16 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;726.43;159.82;886.25;non_pagata;ricevuta
+F-2021/0115;Mon Nov 15 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;176.98;38.94;215.92;non_pagata;ricevuta
+F-2021/0104;Fri Nov 12 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;360.00;79.20;439.20;non_pagata;ricevuta
+F-2021/0114;Fri Nov 12 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;Q8 OILS ITALIA SRL;IT08526680155;via UBERTO VISCONTI DI MODRONE;567.19;124.78;691.97;non_pagata;ricevuta
+F-2021/0113;Fri Nov 05 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";608.30;133.83;742.13;non_pagata;ricevuta
+F-2021/0111;Wed Nov 03 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DAC SRL;02675390351;"Viale j. f. Kennedy, 21/A";405.95;89.31;495.25;non_pagata;ricevuta
+F-2021/0108;Sun Oct 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;139.12;30.61;169.73;non_pagata;ricevuta
+F-2021/0109;Sun Oct 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;552.56;121.56;674.12;non_pagata;ricevuta
+F-2021/0110;Sun Oct 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;494.41;108.77;603.18;non_pagata;ricevuta
+F-2021/0107;Fri Oct 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1031.29;226.88;1258.17;non_pagata;ricevuta
+F-2021/0112;Thu Oct 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAC SRL;02675390351;"Viale j. f. Kennedy, 21/A";391.60;86.15;477.75;non_pagata;ricevuta
+F-2021/0098;Tue Oct 19 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";92.25;20.30;112.55;non_pagata;ricevuta
+F-2021/0099;Fri Oct 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";307.50;67.65;375.15;non_pagata;ricevuta
+F-2021/0102;Fri Oct 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;258.11;56.78;314.89;non_pagata;ricevuta
+F-2021/0100;Wed Oct 06 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";42.09;9.26;51.35;non_pagata;ricevuta
+F-2021/0097;Fri Oct 01 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";430.82;94.78;525.60;non_pagata;ricevuta
+F-2021/0095;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;58.73;12.92;71.65;non_pagata;ricevuta
+F-2021/0101;Thu Sep 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;147.29;32.40;179.69;non_pagata;ricevuta
+F-2021/0089;Wed Sep 29 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;282.76;62.21;344.96;non_pagata;ricevuta
+F-2021/0096;Mon Sep 27 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;25.41;5.59;31.00;non_pagata;ricevuta
+F-2021/0090;Mon Sep 20 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;59.04;12.99;72.03;non_pagata;ricevuta
+F-2021/0094;Mon Sep 20 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;554.73;122.04;676.77;non_pagata;ricevuta
+F-2021/0092;Fri Sep 17 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";597.35;131.42;728.77;non_pagata;ricevuta
+F-2021/0093;Thu Sep 16 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;80.33;17.67;98.00;non_pagata;ricevuta
+F-2021/0088;Wed Sep 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;580.75;127.76;708.51;non_pagata;ricevuta
+F-2021/0091;Wed Sep 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;605.29;133.16;738.45;non_pagata;ricevuta
+F-2021/0079;Wed Sep 01 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;41.00;9.02;50.02;non_pagata;ricevuta
+F-2021/0077;Tue Aug 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;461.43;101.51;562.94;non_pagata;ricevuta
+F-2021/0087;Tue Aug 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;550.16;121.03;671.19;non_pagata;ricevuta
+F-2021/0073;Mon Aug 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;87.30;19.21;106.50;non_pagata;ricevuta
+F-2021/0080;Mon Aug 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";399.85;87.97;487.82;non_pagata;ricevuta
+F-2021/0082;Mon Aug 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;87.30;19.21;106.51;non_pagata;ricevuta
+F-2021/0074;Sun Aug 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;142.60;31.37;173.98;non_pagata;ricevuta
+F-2021/0081;Fri Aug 13 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";347.55;76.46;424.01;non_pagata;ricevuta
+F-2021/0076;Fri Aug 06 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAC SRL;02675390351;"Viale j. f. Kennedy, 21/A";465.88;102.49;568.37;non_pagata;ricevuta
+F-2021/0078;Fri Aug 06 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAI BINBING;IT05049100752;VIA ALESSANDRO FLEMING 9;144.00;31.68;175.68;non_pagata;ricevuta
+F-2021/0084;Fri Aug 06 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";154.50;33.99;188.49;non_pagata;ricevuta
+F-2021/0086;Wed Aug 04 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;695.83;153.08;848.91;non_pagata;ricevuta
+F-2021/0075;Tue Aug 03 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1095.38;240.98;1336.36;non_pagata;ricevuta
+F-2021/0072;Mon Aug 02 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;63.00;13.86;76.86;non_pagata;ricevuta
+F-2021/0083;Mon Aug 02 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;63.00;13.86;76.86;non_pagata;ricevuta
+F-2021/0085;Fri Jul 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";321.92;70.82;392.74;non_pagata;ricevuta
+F-2021/0066;Thu Jul 22 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AREXON PETRONAS LUBRICANTS ITALY SPA;05082750968;via antica di cassano 23;383.62;84.40;468.01;non_pagata;ricevuta
+F-2021/0061;Tue Jul 20 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;509.56;112.10;621.66;non_pagata;ricevuta
+F-2021/0063;Fri Jul 16 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";608.24;133.81;742.05;non_pagata;ricevuta
+F-2021/0067;Fri Jul 16 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AREXON PETRONAS LUBRICANTS ITALY SPA;05082750968;via antica di cassano 23;72.67;15.99;88.66;non_pagata;ricevuta
+F-2021/0068;Thu Jul 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;269.72;59.34;329.06;non_pagata;ricevuta
+F-2021/0060;Wed Jul 14 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;X ONE DISTRIBUZIONE SRL;08098661211;via g. pascoli;1233.91;271.46;1505.37;non_pagata;ricevuta
+F-2021/0070;Mon Jul 12 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAVOLA;;;2270.57;499.52;2770.09;non_pagata;ricevuta
+F-2021/0062;Fri Jul 09 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;546.54;120.24;666.78;non_pagata;ricevuta
+F-2021/0071;Mon Jul 05 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAI BINBING;IT05049100752;VIA ALESSANDRO FLEMING 9;144.00;31.68;175.68;non_pagata;ricevuta
+F-2021/0065;Fri Jul 02 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";197.56;43.46;241.02;non_pagata;ricevuta
+F-2021/0069;Wed Jun 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;350.28;77.06;427.34;non_pagata;ricevuta
+F-2021/0064;Sat Jun 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";196.28;43.18;239.46;non_pagata;ricevuta
+F-2021/0058;Fri Jun 25 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;63.12;13.89;77.01;non_pagata;ricevuta
+F-2021/0059;Thu Jun 24 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;5.33;1.17;6.50;non_pagata;ricevuta
+F-2021/0053;Tue Jun 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;350.00;77.00;427.00;non_pagata;ricevuta
+F-2021/0055;Tue Jun 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;136.35;30.00;166.35;non_pagata;ricevuta
+F-2021/0054;Fri Jun 11 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;139.35;30.66;170.01;non_pagata;ricevuta
+F-2021/0057;Fri Jun 11 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";215.53;47.42;262.95;non_pagata;ricevuta
+F-2021/0056;Tue Jun 08 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;391.01;86.02;477.04;non_pagata;ricevuta
+F-2021/0050;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;118.00;25.96;143.96;non_pagata;ricevuta
+F-2021/0052;Mon May 31 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;527.96;116.15;644.12;non_pagata;ricevuta
+F-2021/0047;Fri May 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;11.48;2.53;14.01;non_pagata;ricevuta
+F-2021/0049;Fri May 28 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";527.02;115.94;642.96;non_pagata;ricevuta
+F-2021/0051;Wed May 26 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1033.52;227.38;1260.90;non_pagata;ricevuta
+F-2021/0048;Sat May 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;296.88;65.31;362.19;non_pagata;ricevuta
+F-2021/0046;Fri May 07 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;168.78;37.13;205.91;non_pagata;ricevuta
+F-2021/0043;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;252.98;55.65;308.63;non_pagata;ricevuta
+F-2021/0044;Fri Apr 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;161.36;35.50;196.86;non_pagata;ricevuta
+F-2021/0040;Fri Apr 23 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;332.88;73.23;406.11;non_pagata;ricevuta
+F-2021/0036;Fri Apr 16 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;374.36;63.77;438.13;non_pagata;ricevuta
+F-2021/0038;Thu Apr 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;142.12;31.27;173.39;non_pagata;ricevuta
+F-2021/0039;Thu Apr 15 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;AREXON PETRONAS LUBRICANTS ITALY SPA;05082750968;via antica di cassano 23;191.81;42.20;234.01;non_pagata;ricevuta
+F-2021/0042;Wed Apr 14 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";200.00;44.00;244.00;non_pagata;ricevuta
+F-2021/0045;Tue Apr 13 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";394.93;86.88;481.81;non_pagata;ricevuta
+F-2021/0037;Mon Apr 12 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;234.75;51.65;286.40;non_pagata;ricevuta
+F-2021/0041;Fri Apr 09 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";445.85;98.09;543.94;non_pagata;ricevuta
+F-2021/0031;Tue Mar 30 2021 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LA GIEMME SRL;04009110752;via LECCE LIZZANELLO KM 2;53.29;11.72;65.01;non_pagata;ricevuta
+F-2021/0032;Fri Mar 26 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;74.40;16.37;90.77;non_pagata;ricevuta
+F-2021/0033;Thu Mar 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;33.61;7.39;41.00;non_pagata;ricevuta
+F-2021/0034;Thu Mar 25 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LA GIEMME SRL;04009110752;via LECCE LIZZANELLO KM 2;28.69;6.31;35.00;non_pagata;ricevuta
+F-2021/0030;Fri Mar 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;348.58;76.69;425.27;non_pagata;ricevuta
+F-2021/0035;Fri Mar 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AREXON PETRONAS LUBRICANTS ITALY SPA;05082750968;via antica di cassano 23;398.55;87.68;486.23;non_pagata;ricevuta
+F-2021/0028;Tue Mar 16 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;558.00;122.76;680.76;non_pagata;ricevuta
+F-2021/0026;Mon Mar 15 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";91.99;20.24;112.23;non_pagata;ricevuta
+F-2021/0025;Fri Mar 12 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";516.57;113.65;630.22;non_pagata;ricevuta
+F-2021/0027;Wed Mar 10 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;180.42;39.69;220.11;non_pagata;ricevuta
+F-2021/0024;Mon Mar 08 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;44.28;9.74;54.02;non_pagata;ricevuta
+F-2021/0022;Sun Feb 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;284.25;62.54;346.79;non_pagata;ricevuta
+F-2021/0023;Sun Feb 28 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;542.36;119.32;661.68;non_pagata;ricevuta
+F-2021/0020;Tue Feb 23 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;364.12;80.11;444.23;non_pagata;ricevuta
+F-2021/0021;Tue Feb 23 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;49.50;10.89;60.39;non_pagata;ricevuta
+F-2021/0029;Mon Feb 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;4.92;1.08;6.00;non_pagata;ricevuta
+F-2021/0017;Fri Feb 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;M.D. INTERNATIONAL SRL;01452360413;via Metauro 31/a;372.47;81.94;454.41;non_pagata;ricevuta
+F-2021/0019;Fri Feb 19 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";100.00;22.00;122.00;non_pagata;ricevuta
+F-2021/0018;Wed Feb 17 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;SUD RICAMBI SRL;;via leuca 43 rione castromedia;79.51;17.49;97.00;non_pagata;ricevuta
+F-2021/0015;Wed Feb 10 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;257.02;56.54;313.56;non_pagata;ricevuta
+F-2021/0016;Wed Feb 10 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;111.48;24.53;136.01;non_pagata;ricevuta
+F-2021/0013;Fri Feb 05 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";473.65;104.20;577.85;non_pagata;ricevuta
+F-2021/0011;Wed Feb 03 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;663.84;146.04;809.88;non_pagata;ricevuta
+F-2021/0014;Tue Feb 02 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;1010.86;222.39;1233.25;non_pagata;ricevuta
+F-2021/0012;Mon Feb 01 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;102.50;22.55;125.05;non_pagata;ricevuta
+F-2021/0008;Sun Jan 31 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;312.59;68.77;381.36;non_pagata;ricevuta
+F-2021/0009;Sun Jan 31 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;579.58;127.51;707.09;non_pagata;ricevuta
+F-2021/0010;Sun Jan 31 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;BOTTARI SPA;01651150201;VIA TAVOGLIERE 6D/6E;765.38;168.38;933.76;non_pagata;ricevuta
+F-2021/0007;Wed Jan 27 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;ORMALIGHT ITALY SRL;09771140960;via I Maggio 6;148.10;32.58;180.68;non_pagata;ricevuta
+F-2021/0006;Fri Jan 22 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";197.61;43.47;241.08;non_pagata;ricevuta
+F-2021/0004;Wed Jan 20 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;38.00;8.36;46.36;non_pagata;ricevuta
+F-2021/0002;Thu Jan 14 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CONQORD OIL SRL;08526680155;VIA VOLPEDO 2;527.09;115.96;643.05;non_pagata;ricevuta
+F-2021/0005;Tue Jan 12 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;112.20;24.68;136.88;non_pagata;ricevuta
+F-2021/0001;Thu Jan 07 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;CFT SOC COOP;04448190753;via Raffaello Sanzio 58;74.60;16.41;91.01;non_pagata;ricevuta
+F-2021/0003;Thu Jan 07 2021 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;VISCOCHEM;05031920753;"via Amendola, 97";634.10;139.50;773.60;non_pagata;ricevuta
+F-2019/0001;Fri Mar 22 2019 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DEMAUTO;02585130723;VIA P. LA ROTELLA 4;89.58;19.71;109.28;non_pagata;ricevuta
+F-2018/0005;Tue Oct 30 2018 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;31.31;6.89;38.20;non_pagata;ricevuta
+F-2018/0004;Mon Jul 23 2018 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;140.80;30.98;171.78;non_pagata;ricevuta
+F-2018/0003;Thu Jun 14 2018 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DEMAUTO;02585130723;VIA P. LA ROTELLA 4;0.00;0.00;0.00;non_pagata;ricevuta
+F-2018/0002;Thu May 17 2018 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;0.00;0.00;0.00;non_pagata;ricevuta
+F-2018/0001;Fri Apr 20 2018 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DAC SRL;02675390351;"Viale j. f. Kennedy, 21/A";77.10;16.96;94.06;non_pagata;ricevuta
+F-2017/0002;Tue Jun 06 2017 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;0.00;0.00;0.00;non_pagata;ricevuta
+F-2017/0001;Tue Jan 17 2017 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;AREXON PETRONAS LUBRICANTS ITALY SPA;05082750968;via antica di cassano 23;0.00;0.00;0.00;non_pagata;ricevuta
+F-2016/0006;Tue Sep 06 2016 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;SIDIS;;CONTRADA CALDERISI;17.01;3.74;20.75;non_pagata;ricevuta
+F-2016/0005;Mon Sep 05 2016 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;25.00;5.50;30.50;non_pagata;ricevuta
+F-2016/0004;Fri Mar 04 2016 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;34.10;7.50;41.60;non_pagata;ricevuta
+F-2016/0003;Tue Feb 09 2016 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;7.76;1.71;9.47;non_pagata;ricevuta
+F-2016/0002;Thu Jan 28 2016 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;20.72;4.56;25.28;non_pagata;ricevuta
+F-2016/0001;Mon Jan 11 2016 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;25.00;5.50;30.50;non_pagata;ricevuta
+F-2015/0006;Wed Sep 02 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;69.20;15.22;84.42;non_pagata;ricevuta
+F-2015/0007;Wed Sep 02 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;25.00;5.50;30.50;non_pagata;ricevuta
+F-2015/0005;Thu Jul 02 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;0.00;0.00;0.00;non_pagata;ricevuta
+F-2015/0004;Thu Jun 18 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;CIDA AUTO COMPONENTS;04769580723;strada santa caterina 5/bis;25.78;5.67;31.45;non_pagata;ricevuta
+F-2015/0003;Wed Jun 03 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;50.00;11.00;61.00;non_pagata;ricevuta
+F-2015/0002;Tue May 05 2015 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;66.82;14.70;81.52;non_pagata;ricevuta
+F-2015/0001;Thu Jan 29 2015 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;DEMAUTO;02585130723;VIA P. LA ROTELLA 4;67.40;14.83;82.23;non_pagata;ricevuta
+F-2014/0018;Tue Dec 02 2014 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;237.00;52.14;289.14;non_pagata;ricevuta
+F-2014/0017;Thu Nov 27 2014 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;23.20;5.10;28.30;non_pagata;ricevuta
+F-2014/0016;Mon Aug 04 2014 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;FLL SNC DI LADISA LOCORRIERE FORESIO;06414090727;via deviti de marco 12/18;0.00;0.00;0.00;non_pagata;ricevuta
+F-2014/0015;Tue May 27 2014 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;DEMAUTO;02585130723;VIA P. LA ROTELLA 4;67.00;14.74;81.74;non_pagata;ricevuta
+F-2014/0014;Tue May 06 2014 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;2PDUEPPI PARITI PAOLA;;;19.50;4.29;23.79;non_pagata;ricevuta
+F-2014/0013;Wed Apr 16 2014 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;0.00;0.00;0.00;non_pagata;ricevuta
+F-2014/0012;Thu Feb 20 2014 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;129.01;28.38;157.39;non_pagata;ricevuta
+F-2014/0011;Thu Jan 09 2014 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;15.70;3.45;19.15;non_pagata;ricevuta
+F-2013/0010;Fri Dec 13 2013 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;PELLICCIARO AUTO LINE S.R.L.;05999170722;"v.le De Blasio, trav. 20 n. 1-";40.48;8.91;49.39;non_pagata;ricevuta
+F-2013/0009;Thu Oct 24 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;11.00;2.42;13.42;non_pagata;ricevuta
+F-2013/0008;Mon Sep 09 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;106.19;22.30;128.49;non_pagata;ricevuta
+F-2013/0007;Mon Jul 01 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;46.80;9.83;56.63;non_pagata;ricevuta
+F-2013/0006;Tue Jun 25 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;EKOKEMICA SRL;01332470333;VIA DELL'ARTIGIANATO 5;0.00;0.00;0.00;non_pagata;ricevuta
+F-2013/0005;Mon Jun 10 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;149.00;31.29;180.29;non_pagata;ricevuta
+F-2013/0004;Fri May 10 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;0.00;0.00;0.00;non_pagata;ricevuta
+F-2013/0003;Wed Apr 17 2013 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ELLEFFE TRADE LUIGI FABII S.A.S.;04150680728;via s. jacini 28a;16.90;3.55;20.45;non_pagata;ricevuta
+F-2013/0001;Thu Feb 28 2013 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;LAMPA;01219450200;lampa s.p.a.;44.20;9.28;53.48;non_pagata;ricevuta
+F-2013/0002;Wed Jan 23 2013 00:00:00 GMT+0100 (Ora standard dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;0.00;0.00;0.00;non_pagata;ricevuta
+F-2012/1094;Wed Oct 10 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TRADE POINT S.R.L.;12523910151;"via Monzese, 76";0.00;0.00;0.00;non_pagata;ricevuta
+F-2012/3039;Mon Sep 17 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;0.00;0.00;0.00;non_pagata;ricevuta
+F-2012/0581;Thu Sep 06 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;OTO TOP S.R.L.;01611420207;viale kennedy 21a;0.00;0.00;0.00;non_pagata;ricevuta
+F-2012/0583;Mon Sep 03 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;20.00;4.20;24.20;non_pagata;ricevuta
+F-2012/0582;Mon Jul 30 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;ELLEFFE TRADE LUIGI FABII S.A.S.;04150680728;via s. jacini 28a;42.65;8.96;51.61;non_pagata;ricevuta
+F-2012/0580;Mon May 28 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;RIMAT SRL;00255020729;STR. PROV. 231 KM 76+977;115.86;24.33;140.19;non_pagata;ricevuta
+F-2012/0579;Thu May 10 2012 00:00:00 GMT+0200 (Ora legale dell’Europa centrale);;TAVOLA;;;33.24;6.98;40.22;non_pagata;ricevuta
