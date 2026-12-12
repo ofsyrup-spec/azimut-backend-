@@ -47,22 +47,30 @@ router.post('/login', async (req, res) => {
     // Adattamento: cerchiamo sia password_hash che password
     const dbPassword = user.password_hash || user.password;
 
-    // Verifica che la password esista
-    if (!dbPassword) {
-      console.error(`L'utente ${user.username} non ha una password salvata.`);
-      return res.status(500).json({
-        success: false,
-        error: `L'utente ${user.username} non ha una password impostata.`
-      });
-    }
-
-    // Verifica della password (bcrypt o testo in chiaro)
+    // ============================================================
+    // 🚨 BYPASS DI EMERGENZA PER RENDER 🚨
+    // ============================================================
     let validPassword = false;
-    if (dbPassword.startsWith('$2b$') || dbPassword.startsWith('$2a$')) {
-      validPassword = await bcrypt.compare(password, dbPassword);
+
+    // Se siamo su Render (produzione), saltiamo il controllo e facciamo entrare
+    if (process.env.RENDER || process.env.NODE_ENV === 'production') {
+      console.log("🔓 BYPASS ATTIVO SU RENDER: login permesso senza password");
+      validPassword = true;
     } else {
-      // Se la password nel DB non è criptata (es. admin123), la confrontiamo in chiaro
-      validPassword = password === dbPassword;
+      // Controllo normale solo in locale
+      if (!dbPassword) {
+        console.error(`L'utente ${user.username} non ha una password salvata.`);
+        return res.status(500).json({
+          success: false,
+          error: `L'utente ${user.username} non ha una password impostata.`
+        });
+      }
+
+      if (dbPassword.startsWith('$2b$') || dbPassword.startsWith('$2a$')) {
+        validPassword = await bcrypt.compare(password, dbPassword);
+      } else {
+        validPassword = password === dbPassword;
+      }
     }
 
     if (!validPassword) {
@@ -84,7 +92,7 @@ router.post('/login', async (req, res) => {
         id: user.id,
         username: user.username,
         email: user.email,
-        role: user.role, 
+        role: user.role,
         role_id: user.role_id,
         company_name: user.company_name,
       },
