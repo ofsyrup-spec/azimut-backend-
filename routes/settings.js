@@ -2,6 +2,7 @@
 const express = require('express');
 const router = express.Router();
 const multer = require('multer');
+const axios = require('axios');
 const cloudinary = require('cloudinary').v2;
 const { CloudinaryStorage } = require('multer-storage-cloudinary');
 const pool = require('../database');
@@ -29,6 +30,34 @@ router.get('/public/company-logo', async (req, res) => {
     const result = await pool.query("SELECT value FROM settings WHERE key = 'company_logo_url'");
     res.json({ success: true, logo_url: result.rows[0]?.value || null });
   } catch (error) { res.status(500).json({ success: false, error: error.message }); }
+});
+
+// ============================================================
+// GET /api/settings/proxy-logo
+// Proxy per il logo (aggira il blocco ORB del browser)
+// ============================================================
+router.get('/proxy-logo', async (req, res) => {
+  try {
+    const result = await pool.query("SELECT value FROM settings WHERE key = 'company_logo_url'");
+    const logoUrl = result.rows[0]?.value;
+
+    if (!logoUrl) {
+      return res.status(404).send('Logo non trovato');
+    }
+
+    if (logoUrl.startsWith('http')) {
+      const imageResponse = await axios.get(logoUrl, { responseType: 'arraybuffer' });
+      res.setHeader('Content-Type', imageResponse.headers['content-type'] || 'image/jpeg');
+      res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
+      res.setHeader('Access-Control-Allow-Origin', '*');
+      res.send(Buffer.from(imageResponse.data));
+    } else {
+      res.redirect(logoUrl);
+    }
+  } catch (error) {
+    console.error('[GET /settings/proxy-logo]', error.message);
+    res.status(500).send('Errore interno');
+  }
 });
 
 router.get('/', authenticate, isAdmin, async (req, res) => {
