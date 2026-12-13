@@ -27,7 +27,6 @@ router.post('/login', async (req, res) => {
       return res.status(400).json({ success: false, message: 'Username e password obbligatori' });
     }
 
-    // Prendiamo l'utente e cerchiamo ANCHE il ruolo in user_roles
     const result = await pool.query(
       `SELECT u.*, r.name AS role_name
        FROM users u
@@ -44,45 +43,34 @@ router.post('/login', async (req, res) => {
 
     const user = result.rows[0];
 
-    // Adattamento: cerchiamo sia password_hash che password
+    // Cerchiamo sia password_hash che password
     const dbPassword = user.password_hash || user.password;
 
-    // ============================================================
-    // 🚨 BYPASS DI EMERGENZA PER RENDER 🚨
-    // ============================================================
+    if (!dbPassword) {
+      console.error(`L'utente ${user.username} non ha una password salvata.`);
+      return res.status(500).json({
+        success: false,
+        error: `L'utente ${user.username} non ha una password impostata.`
+      });
+    }
+
+    // Controllo normale della password
     let validPassword = false;
-
-    // Se siamo su Render (produzione), saltiamo il controllo e facciamo entrare
-    if (process.env.RENDER || process.env.NODE_ENV === 'production') {
-      console.log("🔓 BYPASS ATTIVO SU RENDER: login permesso senza password");
-      validPassword = true;
+    if (dbPassword.startsWith('$2b$') || dbPassword.startsWith('$2a$')) {
+      validPassword = await bcrypt.compare(password, dbPassword);
     } else {
-      // Controllo normale solo in locale
-      if (!dbPassword) {
-        console.error(`L'utente ${user.username} non ha una password salvata.`);
-        return res.status(500).json({
-          success: false,
-          error: `L'utente ${user.username} non ha una password impostata.`
-        });
-      }
-
-      if (dbPassword.startsWith('$2b$') || dbPassword.startsWith('$2a$')) {
-        validPassword = await bcrypt.compare(password, dbPassword);
-      } else {
-        validPassword = password === dbPassword;
-      }
+      validPassword = password === dbPassword;
     }
 
     if (!validPassword) {
       return res.status(401).json({ success: false, message: 'Credenziali non valide' });
     }
 
-    // Se c'è un ruolo in user_roles, usa quello, altrimenti usa quello base della colonna users.role
+    // Se c'è un ruolo in user_roles, usa quello
     if (user.role_name) {
       user.role = user.role_name;
     }
 
-    // Genera il token
     const token = generateToken(user);
 
     res.json({
