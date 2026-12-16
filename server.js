@@ -138,7 +138,10 @@ app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 
 // Le immagini vanno fuori dal prefisso /api!
-app.use('/uploads', express.static(path.join('C:/uploads')));
+app.use('/uploads', express.static(path.join('C:/uploads'))); 
+
+// Favicon: risponde vuoto (204) per evitare errori nella console del browser
+app.get('/favicon.ico', (req, res) => res.status(204).end());
 
 // ============================================================
 // ROTTE API
