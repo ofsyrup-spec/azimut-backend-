@@ -275,6 +275,97 @@ router.post('/listini-matrix/copy', authenticate, isAdmin, async (req, res) => {
     client.release();
   }
 });
+// ============================================================
+// GET /api/products/featured/list - Lista articoli in vetrina (admin)
+// ============================================================
+router.get('/featured/list', authenticate, isAdmin, async (req, res) => {
+  try {
+    const result = await pool.query(`
+      SELECT p.*, c.name as category_name, s.name as supplier_name,
+             COALESCE(i.quantity, 0) as stock
+      FROM products p
+      LEFT JOIN categories c ON c.id = p.category_id
+      LEFT JOIN suppliers s ON s.id = p.supplier_id
+      LEFT JOIN inventory i ON i.product_id = p.id
+      WHERE p.deleted_at IS NULL AND p.is_featured = TRUE
+      ORDER BY p.featured_order NULLS LAST, p.id
+      LIMIT 9
+    `);
+    res.json({ success: true, featured: result.rows });
+  } catch (error) {
+    res.status(500).json({ success: false, error: error.message });
+  }
+});
+
+// ============================================================
+// POST /api/products/featured/reorder - Riordina vetrina
+// ============================================================
+router.post('/featured/reorder', authenticate, isAdmin, async (req, res) => {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const { order } = req.body;
+    if (!Array.isArray(order)) {
+      await client.query('ROLLBACK');
+      return res.status(400).json({ success: false, message: 'Array ordine richiesto' });
+    }
+    for (let i = 0; i < order.length; i++) {
+      await client.query(
+        'UPDATE products SET featured_order = $1 WHERE id = $2 AND is_featured = TRUE',
+        [i, order[i]]
+      );
+    }
+    await client.query('COMMIT');
+    res.json({ success: true, message: 'Ordine vetrina aggiornato' });
+  } catch (error) {
+    await client.query('ROLLBACK');
+    res.status(500).json({ success: false, error: error.message });
+  } finally {
+    client.release();
+  }
+});
+
+// ============================================================
+// PUT /api/products/:id/featured - Aggiungi/rimuovi dalla vetrina
+// ============================================================
+router.put('/:id/featured', authenticate, isAdmin, async (req, res) => {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const { id } = req.params;
+    const { featured } = req.body;
+
+    if (featured) {
+      const count = await client.query(
+        'SELECT COUNT(*) FROM products WHERE is_featured = TRUE AND deleted_at IS NULL'
+      );
+      if (parseInt(count.rows[0].count, 10) >= 9) {
+        await client.query('ROLLBACK');
+        return res.status(400).json({ success: false, message: 'Massimo 9 articoli in vetrina' });
+      }
+      const maxOrder = await client.query(
+        'SELECT COALESCE(MAX(featured_order), -1) + 1 AS next FROM products WHERE is_featured = TRUE'
+      );
+      await client.query(
+        'UPDATE products SET is_featured = TRUE, featured_order = $1 WHERE id = $2',
+        [maxOrder.rows[0].next, id]
+      );
+    } else {
+      await client.query(
+        'UPDATE products SET is_featured = FALSE, featured_order = NULL WHERE id = $1',
+        [id]
+      );
+    }
+
+    await client.query('COMMIT');
+    res.json({ success: true, message: featured ? 'Aggiunto alla vetrina' : 'Rimosso dalla vetrina' });
+  } catch (error) {
+    await client.query('ROLLBACK');
+    res.status(500).json({ success: false, error: error.message });
+  } finally {
+    client.release();
+  }
+});
 
 // ============================================================
 // GET /api/products/:id - Dettaglio prodotto
