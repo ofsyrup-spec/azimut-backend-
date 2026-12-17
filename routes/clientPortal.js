@@ -15,7 +15,6 @@ async function getClientRoleId(userId) {
     `, [userId]);
     if (res.rowCount > 0) return res.rows[0].id;
     
-    // Fallback: se l'utente ha un ruolo testuale
     const userRes = await pool.query('SELECT role FROM users WHERE id = $1', [userId]);
     const roleName = userRes.rows[0]?.role;
     if (roleName) {
@@ -222,14 +221,15 @@ router.get('/search', authenticate, async (req, res) => {
 });
 
 // ============================================================
-// GET /api/client/slides - Carosello
+// GET /api/client/slides - Carosello (CORRETTO)
 // ============================================================
 router.get('/slides', authenticate, async (req, res) => {
   try {
     const result = await pool.query(`
-      SELECT id, title, image_url, is_active 
+      SELECT id, title, image_url, is_active, slide_order
       FROM homepage_slides 
-      WHERE is_active = TRUE
+      WHERE is_active = TRUE AND deleted_at IS NULL
+      ORDER BY slide_order, id
     `);
     res.json({ success: true, slides: result.rows });
   } catch (error) {
@@ -239,7 +239,7 @@ router.get('/slides', authenticate, async (req, res) => {
 });
 
 // ============================================================
-// GET /api/client/featured - Vetrina
+// GET /api/client/featured - Vetrina (CORRETTO: solo articoli scelti)
 // ============================================================
 router.get('/featured', authenticate, async (req, res) => {
   try {
@@ -252,7 +252,7 @@ router.get('/featured', authenticate, async (req, res) => {
       if (roleRes.rows.length > 0) defaultDiscount = parseFloat(roleRes.rows[0].default_discount) || 0;
     }
 
-    let result = await pool.query(`
+    const result = await pool.query(`
       SELECT p.id, p.code, p.name, p.description, p.category_id, p.brand, p.model,
              p.image_url, p.base_price, p.vat_rate, p.unit, p.is_published,
              COALESCE(i.quantity, 0) AS stock, c.name AS category_name,
@@ -263,24 +263,8 @@ router.get('/featured', authenticate, async (req, res) => {
       LEFT JOIN categories c ON c.id = p.category_id
       LEFT JOIN prices_by_role pr ON pr.product_id = p.id AND pr.role_id = $1 AND pr.is_active = TRUE
       WHERE p.is_active = TRUE AND p.is_published = TRUE AND p.deleted_at IS NULL AND p.is_featured = TRUE
-      ORDER BY p.featured_order, p.id LIMIT 9
+      ORDER BY p.featured_order NULLS LAST, p.id LIMIT 9
     `, [roleId]);
-
-    if (result.rowCount === 0) {
-      result = await pool.query(`
-        SELECT p.id, p.code, p.name, p.description, p.category_id, p.brand, p.model,
-               p.image_url, p.base_price, p.vat_rate, p.unit, p.is_published,
-               COALESCE(i.quantity, 0) AS stock, c.name AS category_name,
-               COALESCE(pr.price, NULL) AS role_price, COALESCE(pr.discount_percent, NULL) AS role_discount,
-               (SELECT COUNT(*) FROM product_variants WHERE product_id = p.id AND is_active = TRUE) AS variants_count
-        FROM products p
-        LEFT JOIN inventory i ON i.product_id = p.id
-        LEFT JOIN categories c ON c.id = p.category_id
-        LEFT JOIN prices_by_role pr ON pr.product_id = p.id AND pr.role_id = $1 AND pr.is_active = TRUE
-        WHERE p.is_active = TRUE AND p.is_published = TRUE AND p.deleted_at IS NULL
-        ORDER BY p.created_at DESC LIMIT 9
-      `, [roleId]);
-    }
 
     const products = result.rows.map((p) => {
       const basePrice = parseFloat(p.base_price || 0);
