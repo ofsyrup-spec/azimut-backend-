@@ -5,7 +5,7 @@ const http = require('http');
 const { Server } = require('socket.io');
 const cors = require('cors');
 const path = require('path');
-const fs = require('fs'); // <-- AGGIUNTO PER RENDER
+const fs = require('fs');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const jwt = require('jsonwebtoken');
@@ -138,7 +138,8 @@ app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ extended: true, limit: '50mb' }));
 
 // Le immagini vanno fuori dal prefisso /api!
-app.use('/uploads', express.static(path.join('C:/uploads'))); 
+// MODIFICATO: serve da public/uploads (cartella del backend)
+app.use('/uploads', express.static(path.join(__dirname, 'public/uploads')));
 
 // Favicon: risponde vuoto (204) per evitare errori nella console del browser
 app.get('/favicon.ico', (req, res) => res.status(204).end());
@@ -198,12 +199,9 @@ app.use((err, req, res, next) => {
 // ============================================================
 // SERVE IL FRONTEND (REACT) IN PRODUZIONE
 // ============================================================
-// Questo blocco serve per quando andrai su Render: 
-// se l'utente chiede una pagina (es. /admin), gli restituiamo index.html
 const frontendBuildPath = path.join(__dirname, '../catalogo-frontend/dist');
 if (fs.existsSync(frontendBuildPath)) {
   app.use(express.static(frontendBuildPath));
-  // Usiamo una Regular Expression invece di '*' per evitare l'errore di Express 5
   app.get(/.*/, (req, res) => {
     res.sendFile(path.join(frontendBuildPath, 'index.html'));
   });
@@ -214,6 +212,6 @@ if (fs.existsSync(frontendBuildPath)) {
 // ============================================================
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 Server in ascolto sulla porta ${PORT}`);
-  console.log(`📁 Uploads: C:/uploads`);
+  console.log(`📁 Uploads: public/uploads`);
   console.log(`📍 Tracking WebSocket attivo`);
 });
