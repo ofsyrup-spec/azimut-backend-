@@ -2,42 +2,35 @@
 const express = require('express');
 const router = express.Router();
 const multer = require('multer');
-const path = require('path');
-const fs = require('fs');
+const cloudinary = require('cloudinary').v2;
+const { CloudinaryStorage } = require('multer-storage-cloudinary');
 const pool = require('../database');
 const { authenticate, isAdmin } = require('../middleware/auth');
 
 // ============================================================
-// MULTER — Upload slide
+// CLOUDINARY CONFIG
 // ============================================================
-const SLIDE_DIR = 'C:/uploads/slides';
+cloudinary.config({
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
+});
 
-if (!fs.existsSync(SLIDE_DIR)) {
-  fs.mkdirSync(SLIDE_DIR, { recursive: true });
-}
-
-const storage = multer.diskStorage({
-  destination: (req, file, cb) => {
-    if (!fs.existsSync(SLIDE_DIR)) fs.mkdirSync(SLIDE_DIR, { recursive: true });
-    cb(null, SLIDE_DIR);
-  },
-  filename: (req, file, cb) => {
-    const ext = path.extname(file.originalname).toLowerCase();
-    cb(null, `slide-${Date.now()}${ext}`);
+// ============================================================
+// MULTER — Upload slide su Cloudinary
+// ============================================================
+const storage = new CloudinaryStorage({
+  cloudinary: cloudinary,
+  params: {
+    folder: 'azimut/slides',
+    allowed_formats: ['png', 'jpg', 'jpeg', 'webp'],
+    transformation: [{ width: 1600, height: 600, crop: 'limit' }],
   },
 });
 
 const upload = multer({
   storage,
   limits: { fileSize: 2 * 1024 * 1024 }, // 2 MB
-  fileFilter: (req, file, cb) => {
-    const allowed = ['.png', '.jpg', '.jpeg', '.webp'];
-    const ext = path.extname(file.originalname).toLowerCase();
-    if (!allowed.includes(ext)) {
-      return cb(new Error('Formato non supportato. Usa PNG, JPG o WEBP.'));
-    }
-    cb(null, true);
-  },
 });
 
 const toNull = (v) => {
@@ -63,7 +56,7 @@ router.get('/', authenticate, isAdmin, async (req, res) => {
 });
 
 // ============================================================
-// POST /api/slides - Crea slide (con upload)
+// POST /api/slides - Crea slide (con upload su Cloudinary)
 // ============================================================
 router.post('/', authenticate, isAdmin, upload.single('image'), async (req, res) => {
   try {
@@ -71,10 +64,10 @@ router.post('/', authenticate, isAdmin, upload.single('image'), async (req, res)
       return res.status(400).json({ success: false, message: 'Immagine obbligatoria' });
     }
 
-    const imageUrl = `/uploads/slides/${req.file.filename}`;
+    // Cloudinary restituisce l'URL completo in req.file.path
+    const imageUrl = req.file.path;
     const { title, link_url } = req.body;
 
-    // Ordine: ultimo + 1
     const maxOrder = await pool.query(
       'SELECT COALESCE(MAX(slide_order), -1) + 1 AS next_order FROM homepage_slides WHERE deleted_at IS NULL'
     );
@@ -123,7 +116,6 @@ router.put('/:id', authenticate, isAdmin, async (req, res) => {
 
 // ============================================================
 // POST /api/slides/reorder - Riordina slide
-// Body: { order: [id1, id2, id3, ...] }
 // ============================================================
 router.post('/reorder', authenticate, isAdmin, async (req, res) => {
   const dbClient = await pool.connect();
